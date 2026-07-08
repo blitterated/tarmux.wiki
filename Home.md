@@ -1,3 +1,15 @@
+# tarmux
+
+Create individual tarballs for each subdirectory in a directory.
+
+
+## Usage
+
+```sh
+tarmux --destination_folder "~/src/"
+```
+
+
 ## TODO
 
 * capture any remaining command line arguments after the options
@@ -19,6 +31,7 @@
         * regex
     * archive naming for hidden dot folders
     * archive naming for files in root of source folders
+
 
 ## Resources
 
